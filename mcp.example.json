@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "momo-wx": {
+      "command": "py",
+      "args": ["-3.13", "-m", "momo_wx.mcp_server"],
+      "cwd": "C:\\Users\\zxmk7\\Desktop\\momo_WX"
+    }
+  }
+}

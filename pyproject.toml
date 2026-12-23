@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "momo-wx"
+version = "0.1.0"
+description = "Stdio MCP server for the local WeChat window"
+requires-python = ">=3.13"
+dependencies = [
+    "wxauto4==41.1.7",
+    "mcp==2.4.1",
+]
+
+[project.scripts]
+momo-wx-mcp = "momo_wx.mcp_server:main"
+
+[tool.setuptools.packages.find]
+include = ["momo_wx*"]

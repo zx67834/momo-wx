@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+*.egg-info/
+config.json
+data/
+wxauto_logs/
+WeChat*.exe
+*.log
