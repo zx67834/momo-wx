@@ -22,6 +22,8 @@
 
 wxauto4 41.1.7 的安装包在 `vendor/wxauto4-41.1.7-cp313-cp313-win_amd64.whl`，同目录还有它的依赖轮子。这是 Python 3.13、Windows 64 位的包。安装时优先用这份本地包，不从网上再下 wxauto4。
 
+微信 4.1 安装包在 Release：`WeChatWin_4.1.8.107.exe`、`WeChatWin_4.1.9.exe`。两个文件都超过 100MB，不放进 Git 历史。
+
 ```powershell
 py -3.13 -m pip install --find-links vendor -r requirements.txt
 ```
